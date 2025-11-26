@@ -3,7 +3,7 @@
 
 ### IntelliJ IDEA ###
 out/
-!**/src/main/**/out/
+!GeometryLibrary/src/main/**/out/
 !**/src/test/**/out/
 
 ### Eclipse ###
@@ -15,7 +15,7 @@ out/
 .springBeans
 .sts4-cache
 bin/
-!**/src/main/**/bin/
+!GeometryLibrary/src/main/**/bin/
 !**/src/test/**/bin/
 
 ### NetBeans ###
